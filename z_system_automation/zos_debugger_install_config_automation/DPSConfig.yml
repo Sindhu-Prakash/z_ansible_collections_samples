@@ -122,7 +122,7 @@
         commands:
           - RDEFINE STARTED EQAPROF.* STDATA(USER(STCEQA) GROUP(STCGROUP) TRUSTED(NO)) DATA('DEBUG PROFILE SERVICE')
           - SETROPTS RACLIST(STARTED) REFRESH
-
+        max_rc: 4
 ################################################################
     # Secured https communications
 
