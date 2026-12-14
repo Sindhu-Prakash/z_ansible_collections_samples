@@ -129,7 +129,7 @@
     # Set ownership and permissions for SSL keystore
     - name: Change keystore file permissions
       ansible.builtin.raw: "chown STCEQA:STCGROUP {{ CFGDIR }}/keystore.p12 && chmod 640 {{ CFGDIR }}/keystore.p12"
-      changed_when: true
+      become: true
 
 ################################################################
 
