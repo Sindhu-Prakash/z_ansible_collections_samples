@@ -55,7 +55,7 @@
         src: JCLS/EQAWSMPE.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response2
 
@@ -72,7 +72,7 @@
         src: JCLS/EQAWRECV.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response3
 
@@ -89,7 +89,7 @@
         src: JCLS/EQAWALOC.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response4
 
@@ -118,7 +118,7 @@
         src: JCLS/EQAWZFS.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
       register: response5
       when: run_step5 | bool
 
@@ -142,7 +142,7 @@
         src: JCLS/EQAWMKD.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response6
 
@@ -159,7 +159,7 @@
         src: JCLS/EQAWDDEF.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response7
 
@@ -176,7 +176,7 @@
         src: JCLS/EQAWAPLY.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response8
 
@@ -193,7 +193,7 @@
         src: JCLS/EQAWACPT.jcl
         location: local
         use_template: true
-        wait_time: 60
+        wait_time: 120
 
       register: response9
 
