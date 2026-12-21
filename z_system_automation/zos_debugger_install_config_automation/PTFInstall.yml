@@ -12,7 +12,7 @@
 
    # Copy PTF file(s) from local to z/OS dataset(s)
    # The list of files comes from ptf_files in variables.yml (1 or more entries)
-    - name: Copy PTF {{ item }}
+    - name: Copy PTF files
       loop: "{{ ptf_files }}"
       ibm.ibm_zos_core.zos_copy:
         src: files/{{ item }}
