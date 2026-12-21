@@ -47,10 +47,16 @@
       when: filesystem.stat.exists
 
     # Delete debugger USS directories
+    # Runs as ansible_become_user (any user with UID 0), set in the inventory.
+    # 'raw' is used because ansible.builtin.command/shell return EBCDIC-garbled
+    # module output when combined with 'su' become on z/OS.
     - name: Remove Debugger files in zFS
-      ansible.builtin.shell: su -s root -c 'rm -rf {{ eqa_path_prefix }}usr/lpp/IBM/debug' ;
-             su -s root -c 'rm -rf {{ CFGDIR }}' ;
-             su -s root -c 'rm -rf {{ WRKDIR }}'
+      ansible.builtin.raw: rm -rf {{ item }}
+      loop:
+        - "{{ eqa_path_prefix }}usr/lpp/IBM/debug"
+        - "{{ CFGDIR }}"
+        - "{{ WRKDIR }}"
+      become: true
       changed_when: true
 
     # remove STC userids and group
