@@ -237,7 +237,7 @@ For optimal compatibility with the `ibm.ibm_zos_core` collection, Python version
 - **TSO Access:** Ability to submit jobs and run commands
 - **Dataset Access:** CREATE, READ, WRITE, DELETE permissions
 - **RACF Permissions:** Authority to define security resources
-- **Root Access:** Optional, for certain configurations (via surrogate)
+- **Superuser Access:** Mandatory. The user should be a UID=0 user which defines the superuser capability to run this entire automation
 
 #### Required Datasets Access
 
