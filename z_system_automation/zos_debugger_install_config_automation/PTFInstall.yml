@@ -16,7 +16,7 @@
       loop: "{{ ptf_files }}"
       ibm.ibm_zos_core.zos_copy:
         src: files/{{ item }}
-        dest: "{{ zosmf_user }}.{{ item | upper }}"
+        dest: "{{ connect_user }}.{{ item | upper }}"
         dest_data_set:
           type: basic
           space_primary: 200
