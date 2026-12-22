@@ -9,10 +9,10 @@ PYZ: <path_to_python_installation_on_zos_target>      # Python installation path
 ZOAU: <path_to_zoau_installation_on_zos_target>           # ZOAU installation path
 
 
-zos_host: <hostname>
-zos_port: <port>
-zos_user: <username>
-zos_pass: <password>       # ⚠️ Change this or use Ansible Vault!
+connect_host: <hostname>
+connect_port: <port>
+connect_user: <username>
+connect_pass: <password>       # ⚠️ Change this or use Ansible Vault!
 
 
 # Ansible Python Interpreter
