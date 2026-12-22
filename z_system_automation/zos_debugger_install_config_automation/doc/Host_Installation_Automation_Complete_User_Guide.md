@@ -902,6 +902,7 @@ ansible-playbook site.yml -i inventories/inventory.yml -vvv
 ## Post-Installation Verification
 
 ### Verification Checklist
+Note: The below set of verification is a reference only. The values that would be sent in the command arguments may vary from system to system and also on the definition of the variables and system values declared by the User initially. Update accordingly to see the results. 
 
 After installation, verify the following:
 
@@ -980,13 +981,14 @@ tcp        0      0 *:###04                 *:*                     LISTEN
 
 ```bash
 # On z/OS
-D PROG,SVC
+Run the following REXX command on the TSO command shell
+EXEC 'hlq.SEQAEXEC(EQADTSVC)'
 ```
 
 **Expected Output:**
 
 ```
-SVC 245 EQASVC    (or similar SVC number)
+EQA01SVC  2026.163Licensed Materials - Property of IBM 5724-T07 Debug Tool will be seen alongwith the version and compile date of EQA00SVC, EQA01SVC, EQA01SV2 and EQA01TSR
 ```
 
 #### 6. APF Authorization Verification
