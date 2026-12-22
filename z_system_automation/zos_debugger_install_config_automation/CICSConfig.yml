@@ -51,7 +51,7 @@
       ansible.builtin.pause:
         prompt: |
           Ensure the following data sets are added to the DFHRPL DD in your CICS region:
-               {{ zosmf_user }}.EQAIVP.LOADPDSE
+               {{ connect_user }}.EQAIVP.LOADPDSE
                {{ eqa_hlq }}.SEQAMOD
                SYS1.MIGLIB
                SYS1.SIEAMIGE
