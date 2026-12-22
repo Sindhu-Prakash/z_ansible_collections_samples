@@ -469,17 +469,17 @@ PYZ: <path_to_python_installation_on_zos_target>     # Python installation path
 ZOAU: <path_to_zoau_installation_on_zos_target>          # ZOAU installation path
 
 # z/OSMF Configuration
-zosmf_host: hostaddress
-zosmf_port: ###22
-zosmf_user: <USERID>
-zosmf_pass: your_password_here        # ⚠️ Change this or use Ansible Vault!
+connect_host: hostaddress
+connect_port: ###22
+connect_user: <USERID>
+connect_pass: your_password_here        # ⚠️ Change this or use Ansible Vault!
 
 # Ansible Python Interpreter
 ansible_python_interpreter: "{{ PYZ }}/bin/python3"
 
 # Privilege Escalation
 ansible_become_method: su
-ansible_become_password: "{{ zosmf_pass }}"
+ansible_become_password: "{{ connect_pass }}"
 ansible_become_user: < User with UID 0>     
 ansible_su_prompt_l10n: FSUM5019 Enter the password for {{ ansible_become_user }}
 ```
@@ -488,7 +488,7 @@ ansible_su_prompt_l10n: FSUM5019 Enter the password for {{ ansible_become_user }
 
 ```bash
 # Encrypt the password
-ansible-vault encrypt_string 'your_password' --name 'zosmf_pass'
+ansible-vault encrypt_string 'your_password' --name 'connect_pass'
 
 # Use the encrypted value in your file
 ```
