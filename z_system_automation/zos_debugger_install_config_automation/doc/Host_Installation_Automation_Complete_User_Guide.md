@@ -657,9 +657,9 @@ zos_host                   : ok=12   changed=8    unreachable=0    failed=0
 **Verification:**
 
 ```bash
-# On z/OS - Check SVC is installed
-D PROG,SVC
-# Look for debugger SVC (usually SVC 245)
+# On z/OS - Check SVC is installed. Replace hlq with your product's high-level qualifier which you have setup.
+EXEC 'hlq.SEQAEXEC(EQADTSVC)'
+# It prints the version and compile date of EQA00SVC, EQA01SVC, EQA01SV2 and EQA01TSR
 ```
 
 ##### Step 5: DPS Configuration
@@ -895,7 +895,8 @@ ansible-playbook site.yml -i inventories/inventory.yml -vvv
 
 ## Post-Installation Verification
 
-### Verification Checklist
+### Verification Checklist 
+Note: The below set of Verification may need change in the command arguments based on the system and the respectively defined variables/attributes. Hence, keep this below set as a reference and validate against the debugger configured as per your system values.
 
 After installation, verify the following:
 
