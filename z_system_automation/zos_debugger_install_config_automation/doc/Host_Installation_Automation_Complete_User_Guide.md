@@ -988,7 +988,7 @@ EXEC 'hlq.SEQAEXEC(EQADTSVC)'
 **Expected Output:**
 
 ```
-EQA01SVC  2026.163Licensed Materials - Property of IBM 5724-T07 Debug Tool will be seen alongwith the version and compile date of EQA00SVC, EQA01SVC, EQA01SV2 and EQA01TSR
+The output shows the version and compile date of EQA00SVC, EQA01SVC, EQA01SV2 and EQA01TSR. If those appear, the z/OS Debugger SVCs are installed.
 ```
 
 #### 6. APF Authorization Verification
@@ -1004,21 +1004,6 @@ D PROG,APF
 EQAW.VHR0M0.SEQAAUTH,VOL=T#####
 EQAW.VHR0M0.SEQABMOD,VOL=T#####
 EQAW.VHR0M0.SEQAMOD,VOL=T#####
-```
-
-#### 7. RACF Security Verification
-
-```bash
-# On z/OS
-RLIST FACILITY EQA.* ALL
-RLIST STARTED EQAPROF.* ALL
-```
-
-**Expected Output:**
-
-```
-FACILITY: EQA.PROFILE.SERVER
-STARTED: EQAPROF
 ```
 
 ### Functional Testing
