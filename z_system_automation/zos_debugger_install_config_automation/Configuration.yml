@@ -81,10 +81,10 @@
           - SETROPTS GENERIC(FACILITY)
 
     # Grant user access to authorized debug facility
-    - name: Give READ permission to the profile for {{ zosmf_user }}
+    - name: Give READ permission to the profile for {{ connect_user }}
       ibm.ibm_zos_core.zos_tso_command:
         commands:
-          - PERMIT EQADTOOL.AUTHDEBUG CLASS(FACILITY) ID({{ zosmf_user }}) ACCESS(READ)
+          - PERMIT EQADTOOL.AUTHDEBUG CLASS(FACILITY) ID({{ connect_user }}) ACCESS(READ)
 
     # Refresh RACF FACILITY class
     - name: Refresh the FACILITY class
