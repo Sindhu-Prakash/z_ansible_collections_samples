@@ -134,11 +134,11 @@ Software requirements will have additional dependencies such as Python, for the 
 
 ### Step 3: Surrogate User as Root (if necessary)
 
-   - If you need to surrogate your user as root, first run the `initialise.yaml` playbook. This will prepare your environment for running the RDS and DPS automation.
+   - If you need to surrogate your user as root, first run the `initialize.yaml` playbook. This will prepare your environment for running the RDS and DPS automation.
    - Run the following command:
 
      ```bash
-     ansible-playbook initialise.yaml
+     ansible-playbook initialize.yaml
      ```
 
 ### Step 4: Choose Your Installation Method
