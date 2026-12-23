@@ -21,7 +21,7 @@
     # Stop the Debug Profile Service and Remote Debug Service
     - name: Stopping EQAPROF
       ibm.ibm_zos_core.zos_operator:
-        cmd: P EQAPROF1
+        cmd: P EQAPROF
 
     - name: Stopping EQARMTD
       ibm.ibm_zos_core.zos_operator:
